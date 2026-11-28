@@ -1,19 +1,19 @@
 # Sortwick
 
-> Sortwick: Goods Sort Puzzle is a free goods sort (triple match) sorting puzzle game for iPhone and iPad. You move goods between shelves, match three of a kind to clear them, and spend the stars you win restoring Saltwick, a cozy seaside town. Android is in closed testing and is not released yet.
+> Sortwick: Goods Sort Puzzle is a free goods sort (triple match) sorting puzzle game for iPhone, iPad and Android. You move goods between shelves, match three of a kind to clear them, and spend the stars you win restoring Saltwick, a cozy seaside town. It is the same game on the App Store and on Google Play.
 
-Facts (checked 2026-11-18):
+Facts (checked 2026-11-28):
 
 - Name: Sortwick: Goods Sort Puzzle (short name: Sortwick). Website: https://sortwick.com/
 - Genre: goods sort / goods sorting / triple match / match 3 goods puzzle with a town restoration story. Category: Games, Puzzle, Casual. Age rating 4+.
-- Platforms: iPhone and iPad, iOS 17 or later. App Store: https://apps.apple.com/app/id6825466170 (App Store id 6825466170). First released 9 November 2026.
-- Android: closed testing on Google Play, not released. Testers can join at https://sortwick.com/test/
+- Platforms: iPhone and iPad (iOS 17 or later) and Android phones and tablets (Android 8 or later). App Store: https://apps.apple.com/app/id6825466170 (App Store id 6825466170), first released 9 November 2026.
+- Android: released on Google Play: https://play.google.com/store/apps/details?id=com.adrianbaluta.sortwick (package com.adrianbaluta.sortwick). The same game, free, with optional Google Play Games leaderboards and achievements. Android privacy policy: https://sortwick.com/privacy/android/
 - Price: free to download and play. Optional in-app purchases (coin packs, a Starter Pack, Remove Ads, Harbor VIP subscription, Harvest Pass Premium). Purchases never change a level's solution.
 - Ads: no forced ad in the first 100 levels and never after a loss; ads between levels are rare by design; reward videos are always optional; Remove Ads is a one-time purchase.
-- Offline: levels, the town and progress work with no internet and no account. Download size about 27 MB.
+- Offline: levels, the town and progress work with no internet and no account. Download size about 27 MB on the App Store.
 - Rules: levels are limited by moves, not a countdown (only occasional Rush levels are timed). Every level is solvable. Obstacles ("tricks") are introduced one at a time: ice, locks, gifts, chains, crates, fog, belts, cracked shelves, chutes, carousels, counters, blizzards, order tickets. HARD, SUPER HARD and Storm levels.
 - Town: seven areas of Saltwick to restore, from Saltwick Harbor to the Harbor Lights Festival, then islands. Residents (Pip the harbor gull, Nan, Clementine the crab, Basil, Mara) move in and talk.
-- Also: Daily Challenge, weekly Sea Race, a 28-day season, card album, achievements, optional Game Center leaderboards.
+- Also: Daily Challenge, weekly Sea Race, a 28-day season, card album, achievements, optional Game Center (iPhone, iPad) or Google Play Games (Android) leaderboards.
 - Languages: English, German, French, Spanish, Italian, Portuguese (Brazil), Romanian, Japanese, Korean.
 - Made by an independent developer. Contact: support@sortwick.com. Not affiliated with other goods sorting games.
 
@@ -24,7 +24,6 @@ Facts (checked 2026-11-18):
 - [Gameplay trailer](https://sortwick.com/video/): 28-second video with a scene list
 - [Support](https://sortwick.com/support/): lives, purchases, ads, Game Center, backup, reset
 - [Press kit](https://sortwick.com/press/): descriptions, key facts, icon, screenshots, video
-- [Android test](https://sortwick.com/test/): how to join the closed test
 
 ## Other languages
 

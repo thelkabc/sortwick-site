@@ -3,7 +3,7 @@ https://sortwick.com/press/
 Contact: support@sortwick.com
 
 SHORT DESCRIPTION
-Sortwick is a cozy goods-sorting puzzle for iPhone and iPad: tidy shelves, pop triples and bring the seaside town of Saltwick back to life, with residents who walk and talk, six new tricks, SUPER HARD levels and a real challenge. Free, plays offline, no account.
+Sortwick is a cozy goods-sorting puzzle for iPhone, iPad and Android: tidy shelves, pop triples and bring the seaside town of Saltwick back to life, with residents who walk and talk, six new tricks, SUPER HARD levels and a real challenge. Free, plays offline, no account.
 
 LONG DESCRIPTION
 Tidy the shelves. Pop the triples. Bring a seaside town back to life, and meet the people who live there.
@@ -42,13 +42,14 @@ FAIR BY DESIGN
 KEY FACTS
 - Title: Sortwick: Goods Sort Puzzle (display name Sortwick)
 - Developer: Adrian Constantin Baluta (independent, solo)
-- Platform: iPhone and iPad, iOS 17 or later
+- Platform: iPhone and iPad (iOS 17 or later); Android phones and tablets (Android 8 or later)
 - Price: free, with optional in-app purchases and ads
 - Languages: English, German, French, Spanish, Italian, Portuguese (Brazil), Romanian, Japanese, Korean
 - Release: first released 9 November 2026; current version 1.0.5, released 18 November 2026
 - Size: 27 MB on the App Store (version 1.0.5)
 - App Store: https://apps.apple.com/app/id6825466170
-- Game Center: two leaderboards (Daily Challenge, weekly Sea Race) and 91 achievements
+- Google Play: https://play.google.com/store/apps/details?id=com.adrianbaluta.sortwick
+- Game Center (iPhone, iPad) and Google Play Games (Android): two leaderboards (Daily Challenge, weekly Sea Race) and 91 achievements
 - Website: https://sortwick.com
 - Lives and ads: lives refill over time, and a free video gives one back; no ads in the first levels, reward videos always optional, ads between levels rare by design (none in the first 100 levels, never after a loss, none for players with Remove Ads, Harbor VIP or a recent purchase)
 - In-app purchases: coin packs (500 / 1,400 / 3,100 / 8,500 coins), Starter Pack (900 coins, 6 boosters, 1 hour unlimited lives), Harbor VIP (monthly: 60 coins a day, a weekly chest, an extra life, no ads between levels), Harvest Pass Premium (28-day season), Remove Ads

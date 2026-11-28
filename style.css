@@ -266,3 +266,20 @@ header.site nav a.opt{display:none}}
 @keyframes tide{from{transform:translateX(0)}to{transform:translateX(-720px)}}
 @keyframes par{from{transform:translateY(calc(var(--p,30px)))}to{transform:translateY(calc(var(--p,30px)*-1))}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* Google Play beside the App Store (added by scripts/build_landing.py when PLAY_LIVE is on) */
+.stores{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:.6rem .65rem}
+.stores .appbadge{flex:none}
+.playbtn{display:grid;place-items:center;flex:1 1 7rem;max-width:17rem;min-height:60px;padding:.25rem .7rem;border-radius:11px;background:var(--teal);color:#fff;font-weight:800;font-size:.95rem;line-height:1.2;text-align:center;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.18);transition:transform .25s var(--ease)}
+.playbtn .nb,.hero3 .micro .nb{display:inline-block;white-space:nowrap}
+.playbtn:hover{color:#fff;transform:translateY(-2px)}
+html.droid .stores .playbtn{order:-1}
+main.doc .stores{justify-content:flex-start;margin:1.2rem 0}
+main.doc .getit .stores{margin:0}
+.getbar .gb-play{display:none}
+@media(prefers-color-scheme:dark){.playbtn,.playbtn:hover{color:#14211f}}
+@media(max-width:23.5rem){.playbtn{font-size:.86rem;padding:.25rem .45rem}}
+@media(max-width:43.74rem){.getbar .gb-text span{font-size:.8rem}
+.getbar.gb-and .gb-badge{display:none}
+.getbar.gb-and .gb-play{display:grid;place-items:center;flex:none;height:40px;padding:0 .9rem;border-radius:10px;background:var(--teal);color:#fff;font-weight:800;font-size:.95rem}}
+@media(max-width:43.74rem) and (prefers-color-scheme:dark){.getbar.gb-and .gb-play{color:#14211f}}
+@media(min-width:56rem){.hero3 .stores{justify-content:flex-start}.playbtn{flex:0 1 auto;max-width:none;min-height:70px;padding:.3rem 1.2rem;font-size:1.05rem}}
