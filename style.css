@@ -283,3 +283,21 @@ main.doc .getit .stores{margin:0}
 .getbar.gb-and .gb-play{display:grid;place-items:center;flex:none;height:40px;padding:0 .9rem;border-radius:10px;background:var(--teal);color:#fff;font-weight:800;font-size:.95rem}}
 @media(max-width:43.74rem) and (prefers-color-scheme:dark){.getbar.gb-and .gb-play{color:#14211f}}
 @media(min-width:56rem){.hero3 .stores{justify-content:flex-start}.playbtn{flex:0 1 auto;max-width:none;min-height:70px;padding:.3rem 1.2rem;font-size:1.05rem}}
+/* Google Play beside the App Store (added by scripts/build_landing.py when PLAY_LIVE is on) */
+.stores{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:.6rem .65rem}
+.stores .appbadge{flex:none}
+.playbadge{display:inline-block;flex:none;line-height:0;border-radius:10px;transition:transform .25s var(--ease)}
+.playbadge img{width:auto;height:60px}
+.playbadge:hover{transform:translateY(-2px)}
+.hero3 .micro .nb{display:inline-block;white-space:nowrap}
+main.doc .getit .playbadge img{height:50px}
+html.droid .stores .playbadge{order:-1}
+main.doc .stores{justify-content:flex-start;margin:1.2rem 0}
+main.doc .getit .stores{margin:0}
+.getbar .gb-play{display:none}
+@media(max-width:26rem){.stores .appbadge img{width:144px;height:48px}.playbadge img{height:48px}}
+@media(max-width:43.74rem){.getbar .gb-text span{font-size:.8rem}
+.getbar.gb-and .gb-badge{display:none}
+.getbar.gb-and .gb-play{display:grid;place-items:center;flex:none;height:40px;padding:0 .9rem;border-radius:10px;background:var(--teal);color:#fff;font-weight:800;font-size:.95rem}}
+@media(max-width:43.74rem) and (prefers-color-scheme:dark){.getbar.gb-and .gb-play{color:#14211f}}
+@media(min-width:56rem){.hero3 .stores{justify-content:flex-start}.playbadge img{height:70px}}
